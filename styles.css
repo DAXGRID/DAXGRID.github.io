@@ -123,19 +123,30 @@ body {
   border-radius: 4px;
 }
 
-.nav-section-language-dropdown-selection:hover {
+.nav-section-language-dropdown > summary {
+  list-style: none;
   cursor: pointer;
+}
+
+.nav-section-language-dropdown > summary::-webkit-details-marker {
+  display: none;
+}
+
+.nav-section-language-dropdown a {
+  display: block;
+}
+
+.nav-section-language-dropdown > summary:focus-visible,
+.nav-section-language-dropdown a:focus-visible {
+  outline: 2px solid var(--aqua-primary);
+  outline-offset: 2px;
 }
 
 .nav-section-language-dropdown img {
   height: 25px;
 }
 
-#language-selection {
-  display: none;
-}
-
-#language-selection:checked ~ .nav-section-language-dropdown-content {
+.nav-section-language-dropdown[open] > .nav-section-language-dropdown-content {
   display: flex;
 }
 
