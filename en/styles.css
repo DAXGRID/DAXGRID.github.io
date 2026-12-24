@@ -71,10 +71,6 @@ body {
   cursor: pointer;
 }
 
-.default-button--primary {
-  background-color: var(--aqua-primary);
-}
-
 .default-button--secondary {
   background-color: var(--purple-primary);
   color: var(--white-primary);
@@ -880,14 +876,6 @@ body {
 
   .hero-section-secondary-content > img {
     padding-top: 10px;
-  }
-
-  .company-reference-bar {
-    background-color: var(--black-primary);
-  }
-
-  .company-reference-bar > ul {
-    gap: 20px;
   }
 
   .features-section {
