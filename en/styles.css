@@ -1,15 +1,12 @@
 :root {
   --aqua-primary: #00ddd0;
   --purple-primary: #415eb5;
-  --black-primary: #2d4258;
   --white-primary: #f9ffff;
   --grey-primary: #7a84a1;
-  --light-grey-primary: #f0f0f0;
   --dark-grey: #203448;
   --grey: #2d4258;
   --light-grey: #4d657d;
   --greyish-white: #f0f0f0;
-  --black: #203448;
   --white: #ffffff;
 }
 
@@ -233,7 +230,7 @@ body {
 .features-primary-block h2 {
   flex-basis: 100%;
   font-weight: 300;
-  color: var(--black-primary);
+  color: var(--grey);
 }
 
 .features-secondary-block {
@@ -266,12 +263,12 @@ body {
 
 .features-list-item > h3 {
   flex-basis: 100%;
-  color: var(--black-primary);
+  color: var(--grey);
 }
 
 .features-list-item > p {
   flex-basis: 100%;
-  color: var(--black-primary);
+  color: var(--grey);
 }
 
 /* End features section */
@@ -279,7 +276,7 @@ body {
 /* Start customer section */
 
 .customer-section {
-  background-color: var(--black-primary);
+  background-color: var(--grey);
   border-radius: 45px;
   padding: 100px 30px;
   display: flex;
@@ -395,7 +392,7 @@ body {
   display: flex;
   flex-wrap: wrap;
   padding: 30px;
-  color: var(--black-primary);
+  color: var(--grey);
   text-align: left;
   width: 350px;
   min-height: 350px;
@@ -495,7 +492,7 @@ body {
 
 /* Start footer */
 .footer-container {
-  background-color: var(--black-primary);
+  background-color: var(--grey);
   padding: 40px 30px;
   gap: 30px;
   display: flex;
@@ -599,7 +596,7 @@ body {
 
 /* Start diagram overview */
 .diagram-overview {
-  background-color: var(--black);
+  background-color: var(--dark-grey);
 }
 
 .diagram-overview-container {
@@ -711,7 +708,7 @@ body {
 
 /* Start call to action full */
 .call-to-action-full {
-  background-color: var(--black);
+  background-color: var(--dark-grey);
   padding: 200px 150px;
   display: flex;
   flex-wrap: wrap;
