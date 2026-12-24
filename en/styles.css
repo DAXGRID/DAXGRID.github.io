@@ -103,11 +103,11 @@ body {
   font-weight: bold;
 }
 
-.nav-section-links > a {
+.nav-section-links a {
   color: var(--white-primary);
 }
 
-.nav-section-links > a:hover {
+.nav-section-links a:hover {
   color: var(--grey-primary);
 }
 
