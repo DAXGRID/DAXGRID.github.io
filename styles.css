@@ -609,15 +609,23 @@ body {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 60px;
+  gap: 30px;
   max-width: 900px;
 
   & > h1 {
     flex-basis: 100%;
     color: var(--aqua-primary);
-    font-size: 120px;
+    font-size: 80px;
     font-weight: 200;
+    line-height: 1;
   }
+}
+
+.not-found-image {
+  flex-basis: 100%;
+  width: 100%;
+  max-width: 640px;
+  image-rendering: pixelated;
 }
 
 .not-found-message {
