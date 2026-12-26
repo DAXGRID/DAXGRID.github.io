@@ -1,0 +1,27 @@
+# DAX ApS
+
+> DAX ApS is a Danish company that builds specialized software solutions for the utility sector, focused on optimizing work processes and increasing productivity at utility companies. Its product CIM Flow integrates utility IT systems using the IEC CIM standard.
+
+The site is available in Danish (default, at `/`) and English (at `/en/`). Both language versions have the same content.
+
+## Pages
+
+- [Home (English)](https://dax.dk/en/): Company overview.
+- [CIM Flow (English)](https://dax.dk/en/cim-flow.html): Product page for CIM Flow.
+- [Forside (Dansk)](https://dax.dk/): Company overview in Danish.
+- [CIM Flow (Dansk)](https://dax.dk/cim-flow.html): Product page for CIM Flow in Danish.
+
+## CIM Flow
+
+- Central hub where data from utility systems is gathered, refined and distributed to other systems through standardized IEC CIM interfaces.
+- Integrates with ERP systems, MDM systems, SCADA systems and grid calculation software.
+- Takes data from operations, documentation, and installation and metering, and delivers it for grid calculation, reports, project management, benchmarking, data correction, analytics, research and regulatory requirements.
+- Modern cloud solution, hosted on an ISO/IEC 27001-certified cloud platform, with security built in from the start.
+- Developed by DAX founder Jesper Ladegaard, who has 20 years of experience with GIS.
+- No-obligation demos are available on request.
+
+## Contact
+
+- Email: jesper@dax.dk
+- Phone: +45 20 83 51 59
+- CVR: 36684283

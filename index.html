@@ -42,12 +42,18 @@
         "email": "jesper@dax.dk",
         "telephone": "+4520835159",
         "vatID": "DK36684283",
-        "founder": { "@type": "Person", "name": "Jesper Ladegaard" }
+        "founder": { "@type": "Person", "name": "Jesper Ladegaard" },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "email": "jesper@dax.dk",
+          "telephone": "+4520835159",
+          "availableLanguage": ["da", "en"]
+        }
       }
     </script>
   </head>
   <body>
-    <!-- Start nav section -->
     <nav class="nav-section">
       <div class="nav-section-body">
         <a href="/"
@@ -55,11 +61,9 @@
         /></a>
         <ul class="nav-section-links">
           <li><a href="cim-flow.html">CIM Flow</a></li>
-          <!-- <li><a href="#">Cases</a></li> -->
-          <!-- <li><a href="#">Om DAX</a></li> -->
         </ul>
         <details class="nav-section-language-dropdown">
-          <summary
+          <summary aria-label="Vælg sprog"
             ><img
               alt="Dansk"
               class="nav-section-language-dropdown-selection"
@@ -67,20 +71,20 @@
           /></summary>
           <ul class="nav-section-language-dropdown-content">
             <li>
-              <a href="/"><img src="./resources/dk.svg" width="640" height="480" alt="Danish site" /></a>
+              <a href="/" hreflang="da" lang="da"><img src="./resources/dk.svg" width="640" height="480" alt="Dansk" /></a>
             </li>
             <li>
-              <a href="/en"
-                ><img src="./resources/en.svg" width="640" height="480" alt="English site"
+              <a href="/en/" hreflang="en" lang="en"
+                ><img src="./resources/en.svg" width="640" height="480" alt="English"
               /></a>
             </li>
           </ul>
         </details>
       </div>
     </nav>
-    <!-- End nav section -->
 
-    <!-- Start hero section -->
+    <main>
+
     <section class="hero-section">
       <div class="hero-section-body">
         <div class="hero-section-primary-block">
@@ -89,9 +93,6 @@
               <h1>Specialiserede softwareløsninger til forsyningssektoren.</h1>
               <p>Vi er eksperter i at optimere arbejdsprocesser og øge produktivitet hos forsyningsselskaber.</p>
               <div class="introduction-container-actions">
-                <!-- <button class="default-button default-button--secondary"> -->
-                <!--   Læs mere -->
-                <!-- </button> -->
               </div>
             </div>
           </div>
@@ -101,143 +102,12 @@
         </div>
       </div>
     </section>
-    <!-- End hero section -->
 
-    <!-- <\!-- Start features section -\-> -->
-    <!-- <section class="features-section"> -->
-    <!--   <div class="features-section-body"> -->
-    <!--     <div class="features-primary-block"> -->
-    <!--       <h2>Features OpenFTTH</h2> -->
-    <!--       <div class="features-list"> -->
-    <!--         <div class="features-list-item"> -->
-    <!--           <h3>Automatisering af netværksdesign</h3> -->
-    <!--           <p>Fiberoptisk planlægningssoftware automatiserer netværksdesign ved at generere optimale ruter baseret på realtidsdata. Med indbyggede algoritmer, der tager hensyn til faktorer som terræn, eksisterende infrastruktur og afstand, minimerer systemet menneskelige fejl og fremskynder planlægningsprocessen.</p> -->
-    <!--         </div> -->
-    <!--         <div class="features-list-item"> -->
-    <!--           <h3>Værktøjer til omkostningsestimering</h3> -->
-    <!--           <p>Softwaren leverer detaljerede værktøjer til omkostningsestimering, der gør det muligt for projektledere at vurdere de økonomiske konsekvenser af forskellige planlægningsscenarier. Disse værktøjer inkluderer materialer, arbejdskraft og andre ressourcer, hvilket hjælper teams med at holde sig inden for budgettet og samtidig sikre effektiv netværksudrulning.</p> -->
-    <!--         </div> -->
-    <!--         <div class="features-list-item"> -->
-    <!--           <h3>Samarbejde i realtid</h3> -->
-    <!--           <p>Designet til tværfunktionelle teams understøtter systemet samarbejde i realtid, hvilket gør det muligt for ingeniører, planlæggere og projektledere at arbejde på det samme projekt samtidig. Brugere kan dele opdateringer øjeblikkeligt, undgå forsinkelser og sikre, at planlægningsprocessen forbliver koordineret på tværs af afdelinger.</p> -->
-    <!--         </div> -->
-    <!--         <div class="features-list-item"> -->
-    <!--           <h3>GIS-integration</h3> -->
-    <!--           <p>Softwaren integreres med GIS (Geografisk Informationssystem) platforme, hvilket giver en nøjagtig repræsentation af geografiske data for bedre planlægning. Denne integration gør det muligt for brugerne at lægge netværksdesigns over på kort, analysere dækningsområder og vurdere ruters gennemførlighed baseret på virkelige forhold.</p> -->
-    <!--         </div> -->
-    <!--       </div> -->
-    <!--     </div> -->
-    <!--   </div> -->
-    <!-- </section> -->
-    <!-- End features section -->
 
-    <!-- Start customer section -->
-    <!-- <section class="customer-section"> -->
-    <!--   <div class="customer-section-body"> -->
-    <!--     <div class="customer-section-body-text-block"> -->
-    <!--       <h2>Bevis på at løsningen virker</h2> -->
-    <!--       <p>Lorem ipsum dolor sit amet consectetur. Non fringilla etiam justo fringilla semper eget. Sit odio porttitor ultricies pellentesque lobortis.</p> -->
-    <!--     </div> -->
-    <!--     <div class="customer-section-body-case-block"> -->
-    <!--       <div class="customer-case"> -->
-    <!--         <div class="customer-case-container"> -->
-    <!--           <div class="customer-case-text-block"> -->
-    <!--             <h3>Case 1 title</h3> -->
-    <!--             <p>Case 1 body text</p> -->
-    <!--           </div> -->
-    <!--           <a class="customer-case-button" href="#"> -->
-    <!--             <img src="./resources/arrow-icon.svg"  /> -->
-    <!--           </a> -->
-    <!--           <img src="./resources/customer_case_one.png"></img> -->
-    <!--         </div> -->
-    <!--       </div> -->
-    <!--       <div class="customer-case"> -->
-    <!--         <div class="customer-case-container"> -->
-    <!--           <div class="customer-case-text-block"> -->
-    <!--             <h3>Case 2 title</h3> -->
-    <!--             <p>Case 2 body text</p> -->
-    <!--           </div> -->
-    <!--           <a class="customer-case-button" href="#"> -->
-    <!--             <img src="./resources/arrow-icon.svg"  /> -->
-    <!--           </a> -->
-    <!--           <img src="./resources/customer_case_two.png"></img> -->
-    <!--         </div> -->
-    <!--       </div> -->
-    <!--       <div class="customer-case"> -->
-    <!--         <div class="customer-case-container"> -->
-    <!--           <div class="customer-case-text-block"> -->
-    <!--             <h3>Case 3 title</h3> -->
-    <!--             <p>Case 3 text</p> -->
-    <!--           </div> -->
-    <!--           <a class="customer-case-button" href="#"> -->
-    <!--             <img src="./resources/arrow-icon.svg"  /> -->
-    <!--           </a> -->
-    <!--           <img src="./resources/customer_case_three.png"></img> -->
-    <!--         </div> -->
-    <!--       </div> -->
-    <!--     </div> -->
-    <!--   </div> -->
-    <!--   <div class="customer-section-body"> -->
-    <!--     <div class="customer-section-body-text-block"> -->
-    <!--       <h2>Kunde reference title</h2> -->
-    <!--       <p>Kunde reference tekst som er virkelig lang og ligegyldig.</p> -->
-    <!--     </div> -->
-    <!--     <div class="customer-reference-container"> -->
-    <!--       <div class="customer-reference-case"> -->
-    <!--         <div class="customer-reference-case-text-block"> -->
-    <!--           <h3>Customer one reference title</h3> -->
-    <!--           <p>Customer one reference body text</p> -->
-    <!--         </div> -->
-    <!--         <div class="customer-reference-case-employee"> -->
-    <!--           <img class="customer-reference-case-employee-image" src="./resources/customer_employee_reference_one.jpg" /> -->
-    <!--           <div class="customer-reference-case-employee-text"> -->
-    <!--             <p class="customer-reference-case-employee-name">John Doe One<p> -->
-    <!--             <p class="customer-reference-case-employee-title">John Doe One<p> -->
-    <!--           </div> -->
-    <!--         </div> -->
-    <!--       </div> -->
-    <!--       <div class="customer-reference-case"> -->
-    <!--         <div class="customer-reference-case-text-block"> -->
-    <!--           <h3>Customer two reference title</h3> -->
-    <!--           <p>Customer two reference body text</p> -->
-    <!--         </div> -->
-    <!--         <div class="customer-reference-case-employee"> -->
-    <!--           <img class="customer-reference-case-employee-image" src="./resources/customer_employee_reference_two.jpg" /> -->
-    <!--           <div class="customer-reference-case-employee-text"> -->
-    <!--             <p class="customer-reference-case-employee-name">John Doe Two<p> -->
-    <!--             <p class="customer-reference-case-employee-title">John Doe Two<p> -->
-    <!--           </div> -->
-    <!--         </div> -->
-    <!--       </div> -->
-    <!--       <div class="customer-reference-case"> -->
-    <!--         <div class="customer-reference-case-text-block"> -->
-    <!--           <h3>Customer three reference title</h3> -->
-    <!--           <p>Customer three reference body text</p> -->
-    <!--         </div> -->
-    <!--         <div class="customer-reference-case-employee"> -->
-    <!--           <img class="customer-reference-case-employee-image" src="./resources/customer_employee_reference_three.jpg" /> -->
-    <!--           <div class="customer-reference-case-employee-text"> -->
-    <!--             <p class="customer-reference-case-employee-name">John Doe Three<p> -->
-    <!--             <p class="customer-reference-case-employee-title">John Doe Three<p> -->
-    <!--           </div> -->
-    <!--         </div> -->
-    <!--       </div> -->
-    <!--     </div> -->
-    <!-- </section> -->
-    <!-- End customer section -->
 
-    <!-- Start call to action section -->
-    <!-- <section class="call-to-action-section"> -->
-    <!--   <div class="call-to-action-container"> -->
-    <!--     <div class="call-to-action-body"> -->
-    <!--       <h2>Call to action title</h2> -->
-    <!--       <p>Call to action body text</p> -->
-    <!--     </div> -->
-    <!--   </div> -->
-    <!-- </section> -->
-    <!-- End call to action section -->
 
-    <!-- Start footer -->
+    </main>
+
     <footer>
       <div class="footer-container">
         <div class="footer-links">
@@ -252,7 +122,7 @@
           <div class="contact-container">
             <div class="contact-container-text-body">
               <p>
-                <a href="mailto:Email: jesper@dax.dk"
+                <a href="mailto:jesper@dax.dk"
                   >Email: jesper@dax.dk</a
                 >
               </p>
@@ -267,6 +137,5 @@
         </div>
       </div>
     </footer>
-    <!-- End footer -->
   </body>
 </html>
