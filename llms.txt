@@ -24,4 +24,5 @@ The site is available in Danish (default, at `/`) and English (at `/en/`). Both 
 
 - Email: jesper@dax.dk
 - Phone: +45 20 83 51 59
+- Address: Grønnegade 12, 7100 Vejle, Denmark
 - CVR: 36684283
