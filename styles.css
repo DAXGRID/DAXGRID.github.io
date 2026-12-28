@@ -53,6 +53,13 @@ h3 {
   line-height: 1.2;
 }
 
+/* Long Danish compound words would otherwise push narrow phones into horizontal scrolling. */
+h1,
+h2,
+h3 {
+  overflow-wrap: break-word;
+}
+
 p {
   line-height: 2;
   font-size: 16px;
@@ -121,6 +128,7 @@ body {
 
 .nav-section-links a {
   color: var(--white-primary);
+  white-space: nowrap;
 }
 
 .nav-section-links a:hover {
@@ -129,6 +137,16 @@ body {
 
 .nav-section img {
   max-width: 100%;
+}
+
+/* Only a wrapper for the burger menu on phones; elsewhere its children sit directly in the nav. */
+.nav-section-menu {
+  display: contents;
+}
+
+.nav-section-menu-button,
+.nav-section-menu-languages {
+  display: none;
 }
 
 .nav-section-actions {
@@ -148,6 +166,7 @@ body {
 
 .nav-section-language-dropdown {
   z-index: 1;
+  flex-shrink: 0;
 }
 
 .nav-section-language-dropdown-content {
@@ -1096,13 +1115,15 @@ body {
   flex: 0 0 40%;
   height: 400px;
   display: grid;
-  grid-template-columns: 1.2fr 1fr;
-  grid-template-rows: 1fr 1fr;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  /* minmax(0, ...) so the images' own height can't stretch the rows past the collage. */
+  grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
   gap: 10px;
 
   & > img {
     width: 100%;
     height: 100%;
+    min-height: 0px;
     object-fit: cover;
     border-radius: 20px;
   }
@@ -1467,10 +1488,28 @@ body {
 }
 
 @media (max-width: 1024px) {
+  /* The circle goes below the text instead of behind it, so they don't overlap. */
   .product-page-banner {
-    align-items: flex-start;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    height: auto;
+    min-height: calc(100dvh - 75px);
     padding: 0px 20px;
     padding-top: 30px;
+  }
+
+  .product-page-banner-icon {
+    position: static;
+    flex-basis: auto;
+    align-self: flex-end;
+    margin: 0px -150px -70px 0px;
+
+    & > img {
+      display: block;
+      width: 450px;
+    }
   }
 
   .call-to-action-full {
@@ -1610,6 +1649,155 @@ body {
     }
   }
 
+  /* Burger menu, switched on by nav-menu.js. */
+  .nav-section--js {
+    position: relative;
+  }
+
+  .nav-section--js .nav-section-menu-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0px;
+    border: none;
+    background: none;
+    color: var(--white-primary);
+    cursor: pointer;
+
+    &:focus-visible {
+      outline: 2px solid var(--aqua-primary);
+      outline-offset: 2px;
+    }
+  }
+
+  /* Three bars that turn into a cross when the menu is open. */
+  .nav-section-menu-button-bars,
+  .nav-section-menu-button-bars::before,
+  .nav-section-menu-button-bars::after {
+    display: block;
+    width: 24px;
+    height: 2px;
+    border-radius: 2px;
+    background-color: currentColor;
+    transition:
+      transform 0.2s,
+      background-color 0.2s;
+  }
+
+  .nav-section-menu-button-bars {
+    position: relative;
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      left: 0px;
+    }
+
+    &::before {
+      top: -7px;
+    }
+
+    &::after {
+      top: 7px;
+    }
+  }
+
+  .nav-section--open .nav-section-menu-button-bars {
+    background-color: transparent;
+
+    &::before {
+      transform: translateY(7px) rotate(45deg);
+    }
+
+    &::after {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+  }
+
+  .nav-section--js .nav-section-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0px;
+    right: 0px;
+    z-index: 10;
+    flex-direction: column;
+    gap: 25px;
+    padding: 5px 20px 30px 20px;
+    background-color: var(--dark-grey);
+    border-top: 1px solid var(--grey);
+    box-shadow: 0px 20px 30px rgba(0, 0, 0, 0.25);
+  }
+
+  .nav-section--open .nav-section-menu {
+    display: flex;
+  }
+
+  .nav-section--js .nav-section-links {
+    flex-direction: column;
+    gap: 0px;
+    padding: 0px;
+
+    & a {
+      display: block;
+      padding: 18px 0px;
+      text-align: center;
+      font-size: 18px;
+      border-bottom: 1px solid var(--grey);
+    }
+  }
+
+  .nav-section--js .nav-section-actions {
+    & > .default-button {
+      flex: 1;
+      text-align: center;
+      font-size: 16px;
+      padding: 14px 20px;
+    }
+
+    /* The languages are listed by name in the menu instead. */
+    & > .nav-section-language-dropdown {
+      display: none;
+    }
+  }
+
+  .nav-section--js .nav-section-menu-languages {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+
+    & a {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 16px;
+      border-radius: 30px;
+      border: 1px solid var(--light-grey);
+      color: var(--white-primary);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    & a:focus-visible {
+      outline: 2px solid var(--aqua-primary);
+      outline-offset: 2px;
+    }
+
+    & img {
+      height: 18px;
+      width: auto;
+    }
+  }
+
+  /* Marks the language of the page being viewed. */
+  html[lang="da"] .nav-section-menu-languages a[lang="da"],
+  html[lang="en"] .nav-section-menu-languages a[lang="en"] {
+    border-color: var(--aqua-primary);
+  }
+
   .contact-page-info {
     padding: 40px 20px 30px 20px;
     gap: 25px;
@@ -1681,9 +1869,13 @@ body {
     padding-top: 10px;
   }
 
+  /* min-width lets the stacked text shrink on narrow phones, so long words wrap.
+     Not set side by side, where it would let the heading run under the image. */
   .hero-section-primary-content {
     flex-basis: 100%;
+    min-width: 0px;
     justify-content: center;
+    padding: 40px 25px 0px 25px;
   }
 
   .hero-section-secondary-content {
@@ -1746,8 +1938,10 @@ body {
     height: auto;
   }
 
+  /* Stacked cards only need to be as tall as their content. */
   .customer-reference-case {
     flex-basis: 100%;
+    min-height: auto;
   }
 
   .call-to-action-section {
@@ -1774,13 +1968,15 @@ body {
   }
 
   .product-page-banner-icon {
+    margin: 0px -80px -50px 0px;
+
     & > img {
-      width: 450px;
+      width: 300px;
     }
   }
 
   .diagram-overview-container {
-    padding: 20px 60px;
+    padding: 50px 20px;
     color: var(--greyish-white);
     gap: 20px;
     display: flex;
@@ -1900,5 +2096,21 @@ body {
   .other-cases-text > h2,
   .call-to-action-body > h2 {
     font-size: 24px;
+  }
+}
+
+/* Small phones: tighten the nav so everything stays on one line. */
+@media (max-width: 380px) {
+  .nav-section > .nav-section-body {
+    padding: 0px 15px;
+    gap: 10px;
+  }
+
+  .nav-section-body > a > img {
+    width: 60px;
+  }
+
+  .nav-section-actions {
+    gap: 10px;
   }
 }
