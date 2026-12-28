@@ -12,6 +12,8 @@ document.addEventListener("DOMContentLoaded", () => {
     zoom: 16,
     // Don't hijack page scrolling; zoom with the buttons or by pinching.
     scrollWheelZoom: false,
+    // On phones and tablets one finger scrolls the page instead of panning the map.
+    dragging: !L.Browser.mobile,
     // Show tiles instantly instead of fading them in.
     fadeAnimation: false,
   });

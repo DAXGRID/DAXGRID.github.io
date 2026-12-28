@@ -29,11 +29,11 @@
       type="font/woff2"
       crossorigin
     />
-    <link rel="stylesheet" href="reset.css?v=ba15cbe910" />
-    <link rel="stylesheet" href="resources/leaflet/leaflet.css?v=ba15cbe910" />
-    <link rel="stylesheet" href="styles.css?v=ba15cbe910" />
-    <script src="resources/leaflet/leaflet.js?v=ba15cbe910" defer></script>
-    <script src="contact-map.js?v=ba15cbe910" defer></script>
+    <link rel="stylesheet" href="reset.css?v=0067be9bdd" />
+    <link rel="stylesheet" href="resources/leaflet/leaflet.css?v=0067be9bdd" />
+    <link rel="stylesheet" href="styles.css?v=0067be9bdd" />
+    <script src="resources/leaflet/leaflet.js?v=0067be9bdd" defer></script>
+    <script src="contact-map.js?v=0067be9bdd" defer></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -95,45 +95,61 @@
     <main>
 
     <section class="contact-page">
-      <div class="page-hero contact-page-box">
-        <div class="page-hero-body">
-          <div class="page-hero-text">
-            <h1>Kontakt os</h1>
-            <p>Vil I se, hvordan vores løsninger kan hjælpe jer? Kontakt os for en uforpligtende demo eller en snak om jeres behov.</p>
-            <a class="default-button default-button--primary" href="mailto:jesper@dax.dk?subject=Henvendelse%20fra%20dax.dk">Kontakt os</a>
-          </div>
-          <address class="contact-card">
-            <p class="contact-card-name">DAX ApS</p>
-            <dl>
-              <div>
-                <dt>Email:</dt>
-                <dd><a href="mailto:jesper@dax.dk">jesper@dax.dk</a></dd>
-              </div>
-              <div>
-                <dt>Telefon:</dt>
-                <dd><a href="tel:+4520835159">+45 20 83 51 59</a></dd>
-              </div>
-              <div>
-                <dt>Adresse:</dt>
-                <dd>Grønnegade 12, 7100 Vejle</dd>
-              </div>
-            </dl>
-          </address>
-        </div>
-        <div class="contact-map">
-          <div id="contact-map" class="contact-map-canvas" role="region" aria-label="Kort over Vejle midtby med DAX' adresse, Grønnegade 12, markeret.">
-            <noscript>
-              <a class="contact-map-fallback" href="https://www.google.com/maps/search/?api=1&query=Gr%C3%B8nnegade+12%2C+7100+Vejle" target="_blank" rel="noopener">
-                <img src="./resources/contact_map.webp" width="1200" height="500" alt="Kort over Vejle midtby med DAX' adresse, Grønnegade 12, markeret." />
+      <div class="contact-page-info">
+        <h1>Kontakt os</h1>
+        <p class="contact-page-intro">Vil I se, hvordan vores løsninger kan hjælpe jer? Kontakt os for en uforpligtende demo eller en snak om jeres behov.</p>
+        <address>
+          <ul class="contact-methods">
+            <li>
+              <a class="contact-method" href="mailto:jesper@dax.dk?subject=Henvendelse%20fra%20dax.dk">
+                <span class="contact-method-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg>
+                </span>
+                <span class="contact-method-text">
+                  <span class="contact-method-label">Skriv til os</span>
+                  <span class="contact-method-value">jesper@dax.dk</span>
+                </span>
               </a>
-            </noscript>
-          </div>
-          <template id="contact-map-popup">
-            <strong>DAX ApS</strong><br />
-            Grønnegade 12, 7100 Vejle<br />
-            <a href="https://www.google.com/maps/search/?api=1&query=Gr%C3%B8nnegade+12%2C+7100+Vejle" target="_blank" rel="noopener">Åbn i Google Maps</a>
-          </template>
+            </li>
+            <li>
+              <a class="contact-method" href="tel:+4520835159">
+                <span class="contact-method-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" /></svg>
+                </span>
+                <span class="contact-method-text">
+                  <span class="contact-method-label">Ring til os</span>
+                  <span class="contact-method-value">+45 20 83 51 59</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="contact-method" href="https://www.google.com/maps/search/?api=1&query=Gr%C3%B8nnegade+12%2C+7100+Vejle" target="_blank" rel="noopener">
+                <span class="contact-method-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" /><circle cx="12" cy="9.5" r="2.5" /></svg>
+                </span>
+                <span class="contact-method-text">
+                  <span class="contact-method-label">Besøg os</span>
+                  <span class="contact-method-value">Grønnegade 12, 7100 Vejle</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </address>
+        <p class="contact-page-company">DAX ApS · CVR: 36684283</p>
+      </div>
+      <div class="contact-map">
+        <div id="contact-map" class="contact-map-canvas" role="region" aria-label="Kort over Vejle midtby med DAX' adresse, Grønnegade 12, markeret.">
+          <noscript>
+            <a class="contact-map-fallback" href="https://www.google.com/maps/search/?api=1&query=Gr%C3%B8nnegade+12%2C+7100+Vejle" target="_blank" rel="noopener">
+              <img src="./resources/contact_map.webp" width="1200" height="500" alt="Kort over Vejle midtby med DAX' adresse, Grønnegade 12, markeret." />
+            </a>
+          </noscript>
         </div>
+        <template id="contact-map-popup">
+          <strong>DAX ApS</strong><br />
+          Grønnegade 12, 7100 Vejle<br />
+          <a href="https://www.google.com/maps/search/?api=1&query=Gr%C3%B8nnegade+12%2C+7100+Vejle" target="_blank" rel="noopener">Åbn i Google Maps</a>
+        </template>
       </div>
     </section>
 
