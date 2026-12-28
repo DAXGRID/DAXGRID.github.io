@@ -12,6 +12,8 @@ document.addEventListener("DOMContentLoaded", () => {
     zoom: 16,
     // Don't hijack page scrolling; zoom with the buttons or by pinching.
     scrollWheelZoom: false,
+    // Show tiles instantly instead of fading them in.
+    fadeAnimation: false,
   });
 
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
