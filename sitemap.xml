@@ -27,4 +27,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://dax.dk/en/cim-flow.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dax.dk/cim-flow.html" />
   </url>
+  <url>
+    <loc>https://dax.dk/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://dax.dk/contact.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dax.dk/en/contact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dax.dk/contact.html" />
+  </url>
+  <url>
+    <loc>https://dax.dk/en/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://dax.dk/contact.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dax.dk/en/contact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dax.dk/contact.html" />
+  </url>
 </urlset>

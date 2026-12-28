@@ -87,6 +87,11 @@ body {
   cursor: pointer;
 }
 
+.default-button--primary {
+  background-color: var(--aqua-primary);
+  color: var(--dark-grey);
+}
+
 .default-button--secondary {
   background-color: var(--purple-primary);
   color: var(--white-primary);
@@ -124,6 +129,21 @@ body {
 
 .nav-section img {
   max-width: 100%;
+}
+
+.nav-section-actions {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+
+  & > .default-button {
+    font-size: 14px;
+    white-space: nowrap;
+  }
+
+  & > .default-button:hover {
+    background-color: var(--white-primary);
+  }
 }
 
 .nav-section-language-dropdown {
@@ -1036,6 +1056,314 @@ body {
 }
 /* End case testimonial */
 
+/* Start page hero */
+.page-hero {
+  background-color: var(--grey);
+  border-radius: 0px 0px 45px 45px;
+  padding: 60px 50px;
+  color: var(--white-primary);
+}
+
+.page-hero-body {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.page-hero-text {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+
+  & > h1 {
+    flex-basis: 100%;
+    font-weight: 500;
+  }
+
+  & > p {
+    flex-basis: 100%;
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 1.5;
+    color: var(--greyish-white);
+  }
+}
+
+.page-hero-collage {
+  flex: 0 0 40%;
+  height: 400px;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 10px;
+
+  & > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+  }
+
+  & > img:first-child {
+    grid-row: span 2;
+  }
+}
+
+.page-hero-logos {
+  max-width: 1100px;
+  margin: 50px auto 0px auto;
+  background-color: var(--dark-grey);
+  border-radius: 20px;
+  padding: 25px 40px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 30px 60px;
+
+  & > img {
+    height: 40px;
+    width: auto;
+  }
+}
+/* End page hero */
+
+/* Start contact page */
+/* The contact details and map share the screen height, so both fit without scrolling. */
+.contact-page {
+  min-height: calc(100dvh - 75px);
+  background-color: var(--grey);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contact-page-box {
+  flex: 1;
+  width: 100%;
+  max-width: 1200px;
+  border-radius: 0px;
+  padding: 50px 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+
+  & > .page-hero-body {
+    width: 100%;
+  }
+
+  & h1 {
+    font-size: 52px;
+  }
+}
+
+.contact-card {
+  flex: 0 0 40%;
+  background-color: var(--dark-grey);
+  padding: 30px 40px;
+  font-style: normal;
+
+  & dl {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid var(--light-grey);
+  }
+
+  & dt {
+    font-size: 14px;
+    color: var(--grey-primary);
+    margin-bottom: 5px;
+  }
+
+  & dd {
+    font-size: 18px;
+  }
+
+  & dd a {
+    color: var(--white);
+    text-decoration: underline;
+  }
+
+  & dd a:hover {
+    color: var(--aqua-primary);
+  }
+}
+
+.contact-card-name {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.contact-map {
+  position: relative;
+  flex: 1;
+  min-height: 220px;
+  display: flex;
+}
+
+/* Own stacking context, so Leaflet's z-indexes stay inside the map. */
+.contact-map-canvas {
+  position: relative;
+  z-index: 0;
+  flex: 1;
+  overflow: clip;
+  background-color: var(--greyish-white);
+  font-family: "Sora", sans-serif;
+
+  & .leaflet-tile-pane {
+    filter: grayscale(1) contrast(0.85) brightness(1.05);
+  }
+
+
+  & .leaflet-popup-content {
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--grey);
+  }
+
+  & .leaflet-popup-content a {
+    color: var(--purple-primary);
+    text-decoration: underline;
+  }
+}
+
+.contact-map-marker {
+  border-radius: 50%;
+  background-color: var(--aqua-primary);
+  border: 6px solid var(--dark-grey);
+  box-shadow: 0px 0px 0px 10px rgba(0, 221, 208, 0.35);
+}
+
+/* Shown instead of the map when JavaScript is turned off. */
+.contact-map-fallback > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* End contact page */
+
+/* Start other cases */
+.other-cases {
+  background-color: var(--grey);
+  border-radius: 45px;
+  padding: 80px 30px;
+  margin-top: 50px;
+}
+
+.other-cases-body {
+  max-width: 1040px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.other-cases-text {
+  color: var(--white-primary);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  & > h2 {
+    font-size: 32px;
+    font-weight: 600;
+  }
+
+  & > p {
+    font-weight: 300;
+  }
+}
+
+.other-cases-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.other-cases-item {
+  position: relative;
+  flex: 1;
+  min-width: 280px;
+  min-height: 300px;
+  border-radius: 20px;
+  overflow: clip;
+
+  & > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.other-cases-item-text {
+  position: absolute;
+  left: 30px;
+  right: 90px;
+  bottom: 25px;
+  color: var(--white-primary);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  & > h3 {
+    font-size: 20px;
+    font-weight: 600;
+  }
+
+  & > p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+}
+
+/* Darkens the bottom of the image so the text stays readable. */
+.other-cases-item::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent 60%);
+}
+
+.other-cases-item-text,
+.other-cases-item > .customer-case-button {
+  z-index: 2;
+}
+
+.other-cases .customer-reference-container {
+  max-width: none;
+  gap: 30px;
+}
+
+.other-cases .customer-reference-case-text-block {
+  & > h3 {
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  & > p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--grey-primary);
+  }
+}
+/* End other cases */
+
+.call-to-action-body > h2 {
+  font-size: 32px;
+  font-weight: 600;
+}
+
 @media (max-width: 1200px) {
   h1 {
     font-size: 48px;
@@ -1148,6 +1476,21 @@ body {
     gap: 50px;
     padding: 50px 30px;
   }
+
+  .page-hero {
+    padding: 40px 30px;
+  }
+
+  .page-hero-body {
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+
+  .page-hero-text,
+  .page-hero-collage,
+  .contact-card {
+    flex-basis: 100%;
+  }
 }
 
 @media (max-width: 768px) {
@@ -1166,6 +1509,38 @@ body {
   .nav-section-links {
     /* For now until more pages are added we just allow it to be displayed */
     /* display: none; */
+    gap: 20px;
+  }
+
+  .nav-section > .nav-section-body {
+    padding: 0px 20px;
+    gap: 15px;
+  }
+
+  .nav-section-actions {
+    gap: 15px;
+
+    & > .default-button {
+      font-size: 12px;
+      padding: 8px 12px;
+    }
+  }
+
+  .contact-page-box {
+    padding: 40px 20px;
+    gap: 30px;
+
+    & h1 {
+      font-size: 28px;
+    }
+  }
+
+  .contact-map {
+    min-height: 280px;
+  }
+
+  .contact-card {
+    padding: 25px;
   }
 
   .hero-section {
@@ -1381,5 +1756,28 @@ body {
   .case-testimonial-image {
     width: 140px;
     height: 140px;
+  }
+
+  .page-hero-collage {
+    height: 300px;
+  }
+
+  .page-hero-logos {
+    padding: 20px;
+    gap: 20px 30px;
+
+    & > img {
+      height: 30px;
+    }
+  }
+
+  .other-cases {
+    border-radius: 25px;
+    padding: 50px 15px;
+  }
+
+  .other-cases-text > h2,
+  .call-to-action-body > h2 {
+    font-size: 24px;
   }
 }

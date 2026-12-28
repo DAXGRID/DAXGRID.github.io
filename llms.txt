@@ -10,6 +10,8 @@ The site is available in Danish (default, at `/`) and English (at `/en/`). Both 
 - [CIM Flow (English)](https://dax.dk/en/cim-flow.html): Product page for CIM Flow.
 - [Forside (Dansk)](https://dax.dk/): Company overview in Danish.
 - [CIM Flow (Dansk)](https://dax.dk/cim-flow.html): Product page for CIM Flow in Danish.
+- [Contact (English)](https://dax.dk/en/contact.html): Contact details and demo requests.
+- [Kontakt (Dansk)](https://dax.dk/contact.html): Contact details and demo requests in Danish.
 
 ## CIM Flow
 

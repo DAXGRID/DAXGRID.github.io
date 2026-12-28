@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontakt DAX | DAX ApS</title>
+    <meta name="description" content="Kontakt DAX for en uforpligtende demo eller en snak om, hvordan vi kan hjælpe jeres forsyningsselskab." />
+    <link rel="canonical" href="https://dax.dk/contact.html" />
+    <link rel="alternate" hreflang="da" href="https://dax.dk/contact.html" />
+    <link rel="alternate" hreflang="en" href="https://dax.dk/en/contact.html" />
+    <link rel="alternate" hreflang="x-default" href="https://dax.dk/contact.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="DAX ApS" />
+    <meta property="og:locale" content="da_DK" />
+    <meta property="og:title" content="Kontakt DAX | DAX ApS" />
+    <meta property="og:description" content="Kontakt DAX for en uforpligtende demo eller en snak om, hvordan vi kan hjælpe jeres forsyningsselskab." />
+    <meta property="og:url" content="https://dax.dk/contact.html" />
+    <meta property="og:image" content="https://dax.dk/resources/icon-512.png" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/resources/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#203448" />
+    <link
+      rel="preload"
+      href="resources/fonts/sora-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="reset.css" />
+    <link rel="stylesheet" href="resources/leaflet/leaflet.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="resources/leaflet/leaflet.js" defer></script>
+    <script src="contact-map.js" defer></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ContactPage",
+        "name": "Kontakt DAX | DAX ApS",
+        "url": "https://dax.dk/contact.html",
+        "inLanguage": "da",
+        "mainEntity": {
+          "@type": "Organization",
+          "name": "DAX ApS",
+          "url": "https://dax.dk/",
+          "email": "jesper@dax.dk",
+          "telephone": "+4520835159",
+          "vatID": "DK36684283",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Grønnegade 12",
+            "postalCode": "7100",
+            "addressLocality": "Vejle",
+            "addressCountry": "DK"
+          }
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <nav class="nav-section">
+      <div class="nav-section-body">
+        <a href="/"
+          ><img src="./resources/logo.svg" width="80" height="50" alt="DAX"
+        /></a>
+        <ul class="nav-section-links">
+          <li><a href="cim-flow.html">CIM Flow</a></li>
+        </ul>
+        <div class="nav-section-actions">
+          <a class="default-button default-button--primary" href="contact.html">Kontakt os</a>
+          <details class="nav-section-language-dropdown">
+            <summary aria-label="Vælg sprog"
+              ><img
+                alt="Dansk"
+                class="nav-section-language-dropdown-selection"
+                src="./resources/dk.svg" width="640" height="480"
+            /></summary>
+            <ul class="nav-section-language-dropdown-content">
+              <li>
+                <a href="/contact.html" hreflang="da" lang="da"><img src="./resources/dk.svg" width="640" height="480" alt="Dansk" /></a>
+              </li>
+              <li>
+                <a href="/en/contact.html" hreflang="en" lang="en"
+                  ><img src="./resources/en.svg" width="640" height="480" alt="English"
+                /></a>
+              </li>
+            </ul>
+          </details>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+
+    <section class="contact-page">
+      <div class="page-hero contact-page-box">
+        <div class="page-hero-body">
+          <div class="page-hero-text">
+            <h1>Kontakt os</h1>
+            <p>Vil I se, hvordan vores løsninger kan hjælpe jer? Kontakt os for en uforpligtende demo eller en snak om jeres behov.</p>
+            <a class="default-button default-button--primary" href="mailto:jesper@dax.dk?subject=Henvendelse%20fra%20dax.dk">Kontakt os</a>
+          </div>
+          <address class="contact-card">
+            <p class="contact-card-name">DAX ApS</p>
+            <dl>
+              <div>
+                <dt>Email:</dt>
+                <dd><a href="mailto:jesper@dax.dk">jesper@dax.dk</a></dd>
+              </div>
+              <div>
+                <dt>Telefon:</dt>
+                <dd><a href="tel:+4520835159">+45 20 83 51 59</a></dd>
+              </div>
+              <div>
+                <dt>Adresse:</dt>
+                <dd>Grønnegade 12, 7100 Vejle</dd>
+              </div>
+            </dl>
+          </address>
+        </div>
+        <div class="contact-map">
+          <div id="contact-map" class="contact-map-canvas" role="region" aria-label="Kort over Vejle midtby med DAX' adresse, Grønnegade 12, markeret.">
+            <noscript>
+              <a class="contact-map-fallback" href="https://www.google.com/maps/search/?api=1&query=Gr%C3%B8nnegade+12%2C+7100+Vejle" target="_blank" rel="noopener">
+                <img src="./resources/contact_map.webp" width="1200" height="500" alt="Kort over Vejle midtby med DAX' adresse, Grønnegade 12, markeret." />
+              </a>
+            </noscript>
+          </div>
+          <template id="contact-map-popup">
+            <strong>DAX ApS</strong><br />
+            Grønnegade 12, 7100 Vejle<br />
+            <a href="https://www.google.com/maps/search/?api=1&query=Gr%C3%B8nnegade+12%2C+7100+Vejle" target="_blank" rel="noopener">Åbn i Google Maps</a>
+          </template>
+        </div>
+      </div>
+    </section>
+
+    </main>
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-links">
+          <div class="footer-links-container">
+            <a href="/"
+              ><img src="./resources/logo.svg" width="80" height="50" alt="DAX"
+            /></a>
+          </div>
+        </div>
+        <div class="footer-splitter"></div>
+        <div class="contact">
+          <div class="contact-container">
+            <div class="contact-container-text-body">
+              <p>
+                <span class="contact-label">Email:</span>
+                <a href="mailto:jesper@dax.dk"
+                  >jesper@dax.dk</a
+                >
+              </p>
+              <p>
+                <span class="contact-label">Telefon:</span>
+                <a href="tel:+4520835159"
+                  >+45 20 83 51 59</a
+                >
+              </p>
+              <p><span class="contact-label">Adresse:</span>Grønnegade 12, 7100 Vejle</p>
+              <p><span class="contact-label">CVR:</span>36684283</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
